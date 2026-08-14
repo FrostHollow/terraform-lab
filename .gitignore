@@ -4,3 +4,6 @@ terraform.tfstate
 terraform.tfstate.backup
 generated_password.txt
 server_config.yaml
+tfplan
+*.tfplan
+
